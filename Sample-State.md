@@ -28,7 +28,7 @@
         price: 675000,
         year_built: 1948
       },
-       2: {
+      2: {
         id: 2,
         owner_id: 3,
         street_address: "981 Purdue St",
