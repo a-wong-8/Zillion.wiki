@@ -31,17 +31,18 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `street address`     | string    | not null                       |
+| `street_address`     | string    | not null                       |
 | `city`               | string    | not null                       |
 | `state`              | string    | not null                       |
 | `zip code`           | integer   | not null                       |
 | `bed`                | integer   | not null                       |
 | `bath`               | integer   | not null                       |
-| `sq ft`              | integer   | not null                       |
-| `lot size`           | integer   | not null                       |
+| `sqft`               | integer   | not null                       |
+| `lot_size`           | integer   | not null                       |
 | `type`               | string    | not null                       |
+| `description`        | text      | not null                       |
 | `price`              | integer   | not null                       |
-| `year built`         | integer   | not null                       |
+| `year_built`         | integer   | not null                       |
 | `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
