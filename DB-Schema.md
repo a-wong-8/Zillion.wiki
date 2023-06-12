@@ -34,7 +34,7 @@
 | `street_address`     | string    | not null                       |
 | `city`               | string    | not null                       |
 | `state`              | string    | not null                       |
-| `zip code`           | integer   | not null                       |
+| `zip_code`           | integer   | not null                       |
 | `bed`                | integer   | not null                       |
 | `bath`               | integer   | not null                       |
 | `sqft`               | integer   | not null                       |
