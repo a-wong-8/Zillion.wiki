@@ -15,60 +15,44 @@
       1: {
         id: 1,
         owner_id: 2,
-        street_address: "91959 Collins Rue, Corystad, KS 28652-9050",
-        city: San Leandro,
-        state: CA,
-        zip code: ,
-        bed: ,
-        bath: ,
-        sqft: ,
-        lot_size: ,
-        type: ,
-        description: "Numquam dolorem omnis culpa.",
-        price: 200000,
-        year_built: 1970,
-        days_on_market: 21
-        created_at: ,
-        updated_at: ,
+        street_address: "15525 Maubert Ave",
+        city: "San Leandro",
+        state: "CA",
+        zip code: 94578,
+        bed: 3,
+        bath: 1,
+        sqft: 884,
+        lot_size: 5227,
+        type: "single-family",
+        description: "Welcome to this charming single-family residence.",
+        price: 675000,
+        year_built: 1948
       },
-      2: {
+       2: {
         id: 2,
-        uploader_id: 1,
-        address: "Apt. 244 48706 Emilio Avenue, Port Darinmouth, OK 75222-8468",
-        description: "Placeat pariatur sed architecto.",
-        status: "For Rent",
-        price: 1000,
-        type: "Apartment",
-        sqft: 700,
-        daysOnMarket: 10
-      }
-    },
-    searches: {
-      1: {
-        id: 1,
-        userId: 2,
-        streetAddress: null, 
-        city: "Corystad", 
-        state: null, 
-        postalCode: null,
-        status: "For Sale",
-        price: 200000,
-        type: "House",
-        sqft: 2000,
-        lotSize: null,
-        yearBuilt: 1970
+        owner_id: 3,
+        street_address: "981 Purdue St",
+        city: "San Leandro",
+        state: "CA",
+        zip code: 94579,
+        bed: 3,
+        bath: 1,
+        sqft: 1081,
+        lot_size: 5227,
+        type: "single-family",
+        description: "Washington Manor home with convenient access.",
+        price: 772800,
+        year_built: 1951
       }
     },
     saves: {
       1: {
-        id: 1,
-        userId: 1,
-        listingId: 1
+        listing_id: 1,
+        user_id: 1,
       },
       2: {
-        id: 2,
-        userId: 2,
-        listingId: 2
+        listing_id: 2,
+        user_id: 2,
       }
     }
   },
