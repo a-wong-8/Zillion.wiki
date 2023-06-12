@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `users`
+## `Users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -15,7 +15,7 @@
 + index on `session_token, unique: true`
 + `has_many saves`
   
-## `saves`
+## `Saves`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `listing_id`      | bigint    | not null, primary key          |
@@ -27,7 +27,7 @@
 + `belongs_to user`
 + index on `[:id, :user_id]
 
-## `listings`
+## `Listings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
