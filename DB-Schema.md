@@ -36,12 +36,13 @@
 | `city`               | string    | not null                       |
 | `state`              | string    | not null                       |
 | `zip code`           | integer   | not null                       |
-| `bed bath count`     | string    | not null                       |
-| `sq ft`              | string    | not null                       |
-| `lot size`           | string    | not null                       |
+| `bed`                | integer   | not null                       |
+| `bath`               | integer   | not null                       |
+| `sq ft`              | integer   | not null                       |
+| `lot size`           | integer   | not null                       |
 | `type`               | string    | not null                       |
-| `price`              | string    | not null                       |
-| `year built`         | string    | not null                       |
+| `price`              | integer   | not null                       |
+| `year built`         | integer   | not null                       |
 | `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
