@@ -14,16 +14,22 @@
     listings: {
       1: {
         id: 1,
-        uploader_id: 2,
-        street address: "91959 Collins Rue, Corystad, KS 28652-9050",
+        owner_id: 2,
+        street_address: "91959 Collins Rue, Corystad, KS 28652-9050",
+        city: San Leandro,
+        state: CA,
+        zip code: ,
+        bed: ,
+        bath: ,
+        sqft: ,
+        lot_size: ,
+        type: ,
         description: "Numquam dolorem omnis culpa.",
-        status: "For Sale",
         price: 200000,
-        type: "House",
-        sqft: 2000,
-        lotSize: 14,374,
-        yearBuilt: 1970,
-        daysOnMarket: 21
+        year_built: 1970,
+        days_on_market: 21
+        created_at: ,
+        updated_at: ,
       },
       2: {
         id: 2,
