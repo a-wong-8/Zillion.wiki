@@ -4,7 +4,6 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -33,7 +32,16 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `address`            | string    | not null                       |
+| `street address`     | string    | not null                       |
+| `city`               | string    | not null                       |
+| `state`              | string    | not null                       |
+| `zip code`           | integer   | not null                       |
+| `bed bath count`     | string    | not null                       |
+| `sq ft`              | string    | not null                       |
+| `lot size`           | string    | not null                       |
+| `type`               | string    | not null                       |
+| `price`              | string    | not null                       |
+| `year built`         | string    | not null                       |
 | `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
