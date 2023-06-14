@@ -57,8 +57,7 @@
     }
   },
   errors: {
-    login: ["Please enter a valid email"],
-    login: ["password must be longer than 6 characters"]
+    login: ["Please enter a valid email", "password must be longer than 6 characters"]
   },
   session: {
     currentUserId: 2
