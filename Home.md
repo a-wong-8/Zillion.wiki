@@ -2,7 +2,7 @@ Welcome to the Zillion wiki!
 
 # Zillion Design Documents
 
-[Zillion Live]()
+[Zillion Live Link]()
 
 + [Feature List ](https://github.com/a-wong-8/Zillion/wiki/Feature-List)
 
