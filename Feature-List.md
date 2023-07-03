@@ -1,4 +1,4 @@
-Zillion, a Zillow clone, is a real estate marketplace that allows users to browse, save, and list, property listings.
+Zillion, a Zillow clone, is a real estate marketplace that allows users to browse, and list, property listings.
 
 ### 1. Hosting (06/16/2023)
 
